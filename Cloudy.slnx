@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Project Path="Cloudy.Api/Cloudy.Api.csproj" />
+  <Project Path="Cloudy.Application/Cloudy.Application.csproj" />
+  <Project Path="Cloudy.Domain/Cloudy.Domain.csproj" />
+  <Project Path="Cloudy.Infrastructure/Cloudy.Infrastructure.csproj" />
+</Solution>
