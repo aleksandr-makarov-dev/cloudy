@@ -19,4 +19,8 @@
       <ProjectReference Include="..\Cloudy.Domain\Cloudy.Domain.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <Folder Include="Abstract\Storage\Exceptions\" />
+    </ItemGroup>
+
 </Project>
